@@ -1,0 +1,24 @@
+{
+  "invoice": {
+    "invoice_id": "INV-ORBIT-001",
+    "destination": "GAF5JCIBK3PPHOFIO3DLEATFWDPFWX5WD2AFXKVJSFXWKJAGFH56R3SL",
+    "amount": "25",
+    "asset": "XLM",
+    "description": "OrbitInvoice demo settlement",
+    "due": "",
+    "sep7_uri": "web+stellar:pay?destination=GAF5JCIBK3PPHOFIO3DLEATFWDPFWX5WD2AFXKVJSFXWKJAGFH56R3SL&amount=25&memo=INV-ORBIT-001&memo_type=MEMO_TEXT&msg=OrbitInvoice+demo+settlement"
+  },
+  "receipt": {
+    "invoice_id": "INV-ORBIT-001",
+    "tx_hash": "8f6e7254756e98a8cd87771166cdcaee0a28c111bb619a7be6cbf2295f03f405",
+    "ledger": 6313557,
+    "payer": "GB233EQRCUEL4WFJNCYC5HFI2LPWUJC5FRUU2PP7UPR774OTFVP4E2QR",
+    "destination": "GAF5JCIBK3PPHOFIO3DLEATFWDPFWX5WD2AFXKVJSFXWKJAGFH56R3SL",
+    "amount": "25.0000000",
+    "asset": "XLM",
+    "memo": "INV-ORBIT-001",
+    "created_at": "2026-12-18T10:57:20Z"
+  },
+  "network": "stellar-testnet",
+  "explorer": "https://stellar.expert/explorer/testnet/tx/8f6e7254756e98a8cd87771166cdcaee0a28c111bb619a7be6cbf2295f03f405"
+}

@@ -1,0 +1,1 @@
+stellar-sdk>=17  # only for demo_testnet.py; core+tests+UI are stdlib-only
